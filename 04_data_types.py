@@ -1,0 +1,16 @@
+x = 5 # integer
+y = 5.0 # float
+z = "Salam o Alaaekum all the way from Chona" # string
+a = {1, 2, 3, 4, 5} # list of integers
+b = [" saima", "sadia", "saba", "sania"] # list of strings
+c = (1, 2, 3, 4, 5) # tuple of integers
+d = (1.5, 2.5, 3.5, 4.5) # tuple of floats
+e = {"name": "saima", "age": 22, "city": "karachi"} # dictionary
+f = True # boolean
+g = None # NoneType
+h = 3 + 4j # complex number
+i = bytearray(5) # bytearray
+j = bytes(5) # bytes
+k = frozenset([1, 2, 3, 4, 5]) # frozenset
+l = range(1, 10) # range
+m = memoryview(b'hello') # memoryview
